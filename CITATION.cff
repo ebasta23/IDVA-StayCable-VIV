@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the paper if you use this code."
+title: "MATLAB code for: Inerter-based mitigation of vortex-induced vibration in a sagged stay cable near internal resonance"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Basta
+    given-names: Ehab
+    affiliation: "Department of Mechanical Engineering, Virginia Tech"
+  - family-names: Barry
+    given-names: Oumar
+    affiliation: "Department of Mechanical Engineering, Virginia Tech"
